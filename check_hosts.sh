@@ -26,3 +26,4 @@ cat /etc/hosts | while read ip name rest; do
 
     verify_ip "$name" "$ip" "$DNS"
 done
+echo "Modificat de Aylaraaaa21"
